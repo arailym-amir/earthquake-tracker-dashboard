@@ -2,7 +2,7 @@
 
 **[View the live dashboard on Tableau Public](https://public.tableau.com/app/profile/arailym.amir5535/viz/Earthquakedashboard_17975297215690/EarthquakeTracker)**
 
-![Earthquake Tracker dashboard](dashboard.png)
+![Earthquake Tracker dashboard](earthquake-dashboard.png)
 
 ## Overview
 A client needed a single dashboard to analyze and visualize global earthquake patterns using a 30-day sample of earthquake data. I built an interactive Tableau dashboard that lets users track earthquakes day by day and see every view update together.
